@@ -1,0 +1,1 @@
+CoZo FHIR Cookbook availble on request via servicedesk@cozo.be
